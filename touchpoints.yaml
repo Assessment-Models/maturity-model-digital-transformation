@@ -1,10 +1,14 @@
 # =============================================================================
-# touchpoints.yaml — CR-AM-13 Phase 2 DRAFT v0.1.1 (mirror record)
+# touchpoints.yaml — CR-AM-13 v0.1.2-draft (mirror record; Operations v3 criterion remap)
 # Contract: maturity-touchpoint-contract v0.1.0-draft (technehub-labs/dea-metamodel)
 # =============================================================================
+#
+# Operations v3 remap (CR-OM-01): `theirs:` criterion ids updated to the
+# Operations v3 register (nine dimensions, D01..D09). Mapping table:
+# Assessment-Models/maturity-model-operations, migrations/v2-to-v3-map.yaml.
 id: dea:touchpoints-digital-transformation-v1
 repo_id: maturity-model-digital-transformation
-version: 0.1.1-draft
+version: 0.1.2-draft
 status: draft
 metamodel_version: 1.0.0
 contract:
@@ -22,14 +26,14 @@ touchpoints:
   mapping_type: feeds
   summary: >-
     This composite model's strategy and transformation-roadmap maturity feeds
-    the peer's D6 (Strategy Alignment & Operating Blueprint) criteria. The
+    the peer's D01 (Operating Model) criteria — strategy-to-operations linkage. The
     peer assesses strategy-to-operations linkage, not the strategy itself.
   overlap_resolution: >-
     Transformation strategy is assessed HERE. Operations' role in executing
-    the strategy is assessed BY THE PEER (D6).
+    the strategy is assessed BY THE PEER (D01).
   criteria_mapping:
   - ours: strategy-dimension     # composite per-component criteria (maturity/components/)
-    theirs: OPS-D6-SD1-C01
+    theirs: OPS-D01-SD04-C01    # was OPS-D6-SD1-C01
     note: >-
       Component criterion IDs resolve when the composite register publishes;
       mapping anchored at the strategy dimension as declared by the peer.
